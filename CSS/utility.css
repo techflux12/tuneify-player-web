@@ -1,0 +1,69 @@
+.border{
+    border: 2px solid #e6b3ff; /* lavender */
+    margin: 3px;
+}
+
+.flex{
+    display: flex;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.items-center{
+    align-items: center;
+}
+
+.bg-black{
+    background-color: #0b0b12; /* soft black */
+    color: #ffffff;
+}
+
+.invert{
+    filter: invert(1);
+}
+
+.bg-grey{
+    background-color: #151526; /* lavender-black mix */
+    color: #f2eaff;
+}
+
+.rounded{
+    border-radius: 6px;
+}
+
+.m-1{
+    margin: 10px;
+}
+
+.p-1{
+    padding: 15px;
+}
+
+/* ===== Lavender + Pink Scrollbar ===== */
+
+/* Firefox */
+*{
+  scrollbar-width: thin;
+  scrollbar-color: #ff7ad9 #0b0b12;
+}
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar{
+  width: 10px;
+}
+
+::-webkit-scrollbar-track{
+  background: #0b0b12;
+}
+
+::-webkit-scrollbar-thumb{
+  background: linear-gradient(180deg, #e6b3ff, #ff7ad9);
+  border-radius: 10px;
+  border: 2px solid #0b0b12;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background: linear-gradient(180deg, #f0ccff, #ff9fe6);
+}
